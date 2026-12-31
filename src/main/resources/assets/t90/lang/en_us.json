@@ -1,0 +1,3 @@
+{"itemGroup.t90":"Xe tăng T-90A","item.t90.t90a":"Xe tăng T-90A","item.t90.shell":"Đạn pháo 125mm","item.t90.mg_ammo":"Hộp đạn súng máy (50 viên)",
+"entity.t90.t90a":"T-90A","entity.t90.shell":"Đạn pháo","entity.t90.bullet":"Đạn súng máy","key.t90.switch":"Đổi pháo / súng máy",
+"msg.t90.mg":"Vũ khí: SÚNG MÁY","msg.t90.cannon":"Vũ khí: PHÁO 125mm","msg.t90.empty":"Hết đạn! Cầm đạn bấm chuột phải vào xe","msg.t90.ammo":"Đạn pháo: %s | Súng máy: %s"}
